@@ -4,7 +4,7 @@
 
 Runs ``notebooks/raptor_start_here.ipynb`` (CPU, a temporary copy in which each ``plt.show()`` becomes
 ``raptor_docs.themed_figure.show()``) and writes the two images of each chart. The notebook itself stays standalone.
-Needs eagle, hawk, torch, matplotlib, nbclient and ipykernel.
+Needs hawk, torch, matplotlib, nbclient and ipykernel.
 
     python tools/start_here_figures.py
 """

@@ -672,7 +672,8 @@ class StartHereNotebookColabCell(unittest.TestCase):
         self.assertIn("google.colab", text)
         self.assertIn('extra = ""', text)                                             # GPU extras only with a GPU
         self.assertIn('extra = f"[cuda{major}]"', text)
-        self.assertIn('f"raptor-hawk{extra}", f"raptor-eagle{extra}"', text)
+        self.assertIn('f"raptor-hawk{extra}"', text)
+        self.assertNotIn("eagle", text)                                                # hawk is the only Python package
         self.assertIn("sys.version_info", text)                                        # the Python range is checked up front
         self.assertIn("Runtime \u2192 Change runtime type \u2192 T4 GPU", text)
         for line in text.splitlines():
